@@ -1,0 +1,10 @@
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\obj\Debug\Aneeqa's Ultra Calculator.csproj.AssemblyReference.cache
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\obj\Debug\Aneeqa_s_Ultra_Calculator.Form1.resources
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\obj\Debug\Aneeqa_s_Ultra_Calculator.Properties.Resources.resources
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\obj\Debug\Aneeqa's Ultra Calculator.csproj.GenerateResource.cache
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\obj\Debug\Aneeqa's Ultra Calculator.csproj.CoreCompileInputs.cache
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\bin\Debug\Aneeqa's Ultra Calculator.exe.config
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\bin\Debug\Aneeqa's Ultra Calculator.exe
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\bin\Debug\Aneeqa's Ultra Calculator.pdb
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\obj\Debug\Aneeqa's Ultra Calculator.exe
+C:\Users\X1 yoga\Desktop\funds_Comp\Aneeqa's Ultra Calculator\obj\Debug\Aneeqa's Ultra Calculator.pdb
